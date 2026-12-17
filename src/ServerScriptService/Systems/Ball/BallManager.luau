@@ -1,6 +1,4 @@
 local StateMachine = require(script.Parent.Parent.Libs.StateMachine)
-local Pickup = require(script.Parent.Pickup)
-local Throw = require(script.Parent.Throw)
 local CollectionService = game:GetService("CollectionService")
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
 local Network = require(ReplicatedStorage:WaitForChild("Network"))
@@ -63,6 +61,13 @@ function ballManager.new(ball)
 	local self = setmetatable({}, ballManager)
 
 	self.ball = ball
+
+	-- Melhor só aproveitar o proximityprompt do que criar um sistema apenas para personalizar.
+
+	local prompt = ball.ProximityPrompt
+	prompt.Style = Enum.ProximityPromptStyle.Custom
+	prompt.MaxActivationDistance = PICKUP_RANGE
+	prompt.RequiresLineOfSight = false
 
 	self.FSM = StateMachine.new()
 	self.FSM:DefineStates({
@@ -229,7 +234,19 @@ function ballManager:CanPickup(player)
 end
 
 function ballManager:Pickup(player)
-	return Pickup:Execute(self, player)
+	local ok, reason = self:CanPickup(player)
+	if not ok then
+		return false, reason
+	end
+
+	if not self:AttachToHolder(player) then
+		return false, "AttachFailed"
+	end
+
+	debugPrint(player.Name .. " pegou a bola")
+
+	Network.FireBindable("BallPickedUp", player)
+	return true
 end
 
 function ballManager:AttachToHolder(player)
@@ -323,10 +340,10 @@ function ballManager:CanThrow(player)
 end
 
 function ballManager:ThrowRequest(player, target)
-	return Throw:Execute(self, player, target)
-end
+	if not self:CanThrow(player) then
+		return false, "CannotThrow"
+	end
 
-function ballManager:ThrowSuccess(player, target)
 	local direction = target - self.ball.Position
 	direction = Vector3.new(direction.X, 0, direction.Z)
 

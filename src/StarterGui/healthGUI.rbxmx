@@ -9,6 +9,7 @@
       <int name="DisplayOrder">1</int>
       <bool name="Enabled">true</bool>
       <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+      <token name="InputSinkEnabled">0</token>
       <bool name="ResetOnSpawn">false</bool>
       <Ref name="RootLocalizationTable">null</Ref>
       <token name="SafeAreaCompatibility">1</token>
@@ -23,7 +24,7 @@
       </BinaryString>
       <int64 name="SourceAssetId">-1</int64>
       <BinaryString name="Tags"></BinaryString>
-      <UniqueId name="UniqueId">7275c7d9fd7ba2990ae2979200000a13</UniqueId>
+      <UniqueId name="UniqueId">324b4685fa60cd4b0a643dc500000d8e</UniqueId>
       <token name="ZIndexBehavior">1</token>
     </Properties>
     <Item class="Frame" referent="1">
@@ -90,7 +91,7 @@
         <int64 name="SourceAssetId">-1</int64>
         <token name="Style">0</token>
         <BinaryString name="Tags"></BinaryString>
-        <UniqueId name="UniqueId">7275c7d9fd7ba2990ae2979200000a15</UniqueId>
+        <UniqueId name="UniqueId">324b4685fa60cd4b0a643dc500000dd4</UniqueId>
         <bool name="Visible">true</bool>
         <int name="ZIndex">1</int>
       </Properties>
@@ -121,7 +122,7 @@
             <S>0</S>
             <O>10</O>
           </UDim>
-          <UniqueId name="UniqueId">7275c7d9fd7ba2990ae2979200000a1c</UniqueId>
+          <UniqueId name="UniqueId">7c76381d97146d650a644250000009be</UniqueId>
         </Properties>
       </Item>
       <Item class="UIStroke" referent="3">
@@ -151,7 +152,7 @@
           <BinaryString name="Tags"></BinaryString>
           <float name="Thickness">2</float>
           <float name="Transparency">0</float>
-          <UniqueId name="UniqueId">7275c7d9fd7ba2990ae2979200000a1e</UniqueId>
+          <UniqueId name="UniqueId">7c76381d97146d650a644250000009bf</UniqueId>
           <int name="ZIndex">1</int>
         </Properties>
       </Item>
@@ -219,7 +220,7 @@
           <int64 name="SourceAssetId">-1</int64>
           <token name="Style">0</token>
           <BinaryString name="Tags"></BinaryString>
-          <UniqueId name="UniqueId">7275c7d9fd7ba2990ae2979200000a1f</UniqueId>
+          <UniqueId name="UniqueId">62a8144b6ca04d5e0a68527600002d7d</UniqueId>
           <bool name="Visible">true</bool>
           <int name="ZIndex">2</int>
         </Properties>
@@ -287,7 +288,7 @@
             <int64 name="SourceAssetId">-1</int64>
             <token name="Style">0</token>
             <BinaryString name="Tags"></BinaryString>
-            <UniqueId name="UniqueId">7275c7d9fd7ba2990ae2979200000a24</UniqueId>
+            <UniqueId name="UniqueId">324b4685fa60cd4b0a643dc500000e69</UniqueId>
             <bool name="Visible">true</bool>
             <int name="ZIndex">3</int>
           </Properties>
@@ -318,7 +319,7 @@
                 <S>0</S>
                 <O>6</O>
               </UDim>
-              <UniqueId name="UniqueId">7275c7d9fd7ba2990ae2979200000a25</UniqueId>
+              <UniqueId name="UniqueId">7c76381d97146d650a64425000000aa0</UniqueId>
             </Properties>
           </Item>
         </Item>
@@ -349,41 +350,11 @@
             <BinaryString name="Tags"></BinaryString>
             <float name="Thickness">1</float>
             <float name="Transparency">0.4</float>
-            <UniqueId name="UniqueId">6d0cf32da7b764510ae2a4140000098d</UniqueId>
+            <UniqueId name="UniqueId">3f38e2b9392a35e80af9179600000d21</UniqueId>
             <int name="ZIndex">1</int>
           </Properties>
         </Item>
-        <Item class="UICorner" referent="8">
-          <Properties>
-            <string name="Name">UICorner</string>
-            <BinaryString name="AttributesSerialize"></BinaryString>
-            <UDim name="BottomLeftRadius">
-              <S>0</S>
-              <O>6</O>
-            </UDim>
-            <UDim name="BottomRightRadius">
-              <S>0</S>
-              <O>6</O>
-            </UDim>
-            <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
-            <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
-            <bool name="DefinesCapabilities">false</bool>
-            <BinaryString name="SerializedOverrides">
-            </BinaryString>
-            <int64 name="SourceAssetId">-1</int64>
-            <BinaryString name="Tags"></BinaryString>
-            <UDim name="TopLeftRadius">
-              <S>0</S>
-              <O>6</O>
-            </UDim>
-            <UDim name="TopRightRadius">
-              <S>0</S>
-              <O>6</O>
-            </UDim>
-            <UniqueId name="UniqueId">6d0cf32da7b764510ae2a4140000098f</UniqueId>
-          </Properties>
-        </Item>
-        <Item class="Frame" referent="9">
+        <Item class="Frame" referent="8">
           <Properties>
             <string name="Name">damageBar</string>
             <bool name="Active">false</bool>
@@ -447,11 +418,11 @@
             <int64 name="SourceAssetId">-1</int64>
             <token name="Style">0</token>
             <BinaryString name="Tags"></BinaryString>
-            <UniqueId name="UniqueId">6d0cf32da7b764510ae2a41400000991</UniqueId>
+            <UniqueId name="UniqueId">3f38e2b9392a35e80af9179600000d22</UniqueId>
             <bool name="Visible">true</bool>
             <int name="ZIndex">2</int>
           </Properties>
-          <Item class="UICorner" referent="10">
+          <Item class="UICorner" referent="9">
             <Properties>
               <string name="Name">UICorner</string>
               <BinaryString name="AttributesSerialize"></BinaryString>
@@ -478,9 +449,39 @@
                 <S>0</S>
                 <O>6</O>
               </UDim>
-              <UniqueId name="UniqueId">6d0cf32da7b764510ae2a4140000098a</UniqueId>
+              <UniqueId name="UniqueId">3f38e2b9392a35e80af9179600000d25</UniqueId>
             </Properties>
           </Item>
+        </Item>
+        <Item class="UICorner" referent="10">
+          <Properties>
+            <string name="Name">UICorner</string>
+            <BinaryString name="AttributesSerialize"></BinaryString>
+            <UDim name="BottomLeftRadius">
+              <S>0</S>
+              <O>6</O>
+            </UDim>
+            <UDim name="BottomRightRadius">
+              <S>0</S>
+              <O>6</O>
+            </UDim>
+            <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+            <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+            <bool name="DefinesCapabilities">false</bool>
+            <BinaryString name="SerializedOverrides">
+            </BinaryString>
+            <int64 name="SourceAssetId">-1</int64>
+            <BinaryString name="Tags"></BinaryString>
+            <UDim name="TopLeftRadius">
+              <S>0</S>
+              <O>6</O>
+            </UDim>
+            <UDim name="TopRightRadius">
+              <S>0</S>
+              <O>6</O>
+            </UDim>
+            <UniqueId name="UniqueId">3f38e2b9392a35e80af9179600000d23</UniqueId>
+          </Properties>
         </Item>
         <Item class="TextLabel" referent="11">
           <Properties>
@@ -578,7 +579,7 @@
             <bool name="TextWrapped">false</bool>
             <token name="TextXAlignment">2</token>
             <token name="TextYAlignment">1</token>
-            <UniqueId name="UniqueId">6d0cf32da7b764510ae2a41400000992</UniqueId>
+            <UniqueId name="UniqueId">3f38e2b9392a35e80af9179600000d24</UniqueId>
             <bool name="Visible">true</bool>
             <int name="ZIndex">4</int>
           </Properties>
@@ -680,7 +681,7 @@
           <bool name="TextWrapped">true</bool>
           <token name="TextXAlignment">2</token>
           <token name="TextYAlignment">1</token>
-          <UniqueId name="UniqueId">6d0cf32da7b764510ae2a41400000990</UniqueId>
+          <UniqueId name="UniqueId">3f38e2b9392a35e80af9179600000d1a</UniqueId>
           <bool name="Visible">true</bool>
           <int name="ZIndex">2</int>
         </Properties>
@@ -697,7 +698,7 @@
             </BinaryString>
             <int64 name="SourceAssetId">-1</int64>
             <BinaryString name="Tags"></BinaryString>
-            <UniqueId name="UniqueId">6d0cf32da7b764510ae2a4140000098c</UniqueId>
+            <UniqueId name="UniqueId">3f38e2b9392a35e80af9179600000d20</UniqueId>
           </Properties>
         </Item>
       </Item>

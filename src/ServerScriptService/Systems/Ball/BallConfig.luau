@@ -7,7 +7,7 @@ return table.freeze({
 	BOUNDS_TAG = "ArenaBounds", -- NOVO: na peça que delimita a arena
 
 	-- Arena
-	FLOOR_Y = 0, -- NOVO: topo do piso
+	FLOOR_Y = 1.2, -- NOVO: topo do piso
 	SPAWN_MARGIN = 0, -- NOVO: folga extra (studs) para não nascer colada na borda
 	VOID_Y = -500, -- NOVO: abaixo disso a bola é resetada
 
